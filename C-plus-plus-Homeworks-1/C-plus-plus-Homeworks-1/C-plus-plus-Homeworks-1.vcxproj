@@ -21,7 +21,7 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{f6d05e56-aa87-45d4-9e67-903d1c8d7beb}</ProjectGuid>
+    <ProjectGuid>{bdcd133f-47ef-44ee-83f5-53b9bb864fd6}</ProjectGuid>
     <RootNamespace>CplusplusHomeworks1</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
