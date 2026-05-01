@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{bdcd133f-47ef-44ee-83f5-53b9bb864fd6}</ProjectGuid>
-    <RootNamespace>CplusplusHomeworks1</RootNamespace>
+    <ProjectGuid>{cbc8d356-c0a0-4657-bee2-2cf63152a317}</ProjectGuid>
+    <RootNamespace>CHomeworks1</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -139,7 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="C-plus-plus-Homeworks-1.cpp" />
+    <ClCompile Include="C++ Homeworks-1.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
